@@ -80,7 +80,7 @@ Requisitos consolidados e aprovados pelo grupo:
 
 | Versão | Data       | Descrição                                                      | Autor      |
 |--------|------------|----------------------------------------------------------------|------------|
-| 1.0    | 27/03/2025 | Primeira versão da especificação suplementar do AgendeJá.      | [Seu Nome] |
+| 1.0    | 27/03/2025 | Primeira versão da especificação suplementar do AgendeJá.      | Bernnardo|
 
 ---
 
