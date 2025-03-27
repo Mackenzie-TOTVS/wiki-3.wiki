@@ -227,3 +227,6 @@ Esta seção descreve os **requisitos funcionais** do sistema AgendeJá sob a fo
 2. Escolhe entre "Usuários" ou "Consultas".
 3. Executa ações como editar cadastro, remover consulta ou visualizar relatórios.
 
+
+
+![image](https://github.com/user-attachments/assets/3375d8ac-04c9-469e-9d99-0cd372aafb99)
