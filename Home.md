@@ -5,8 +5,39 @@
 ## Levantamento de requisitos:
 
 ### Utilize os artefatos produzidos até agora para realizar o levantamento dos principais requisitos do sistema proposto
+#1. Introdução ao Levantamento de Requisitos
+Com base nos artefatos já desenvolvidos (como modelagem de domínio, descrição do sistema e casos de uso), é possível extrair os principais requisitos funcionais e não funcionais do sistema AgendeJá, uma plataforma voltada ao agendamento de consultas médicas.
+## 2. Requisitos Funcionais (RF)
 
-Com base nos artefatos já produzidos (modelo de casos de uso, descrição do sistema, visão geral e modelagem de domínio), foram levantados os seguintes **requisitos funcionais** e **requisitos não funcionais** do sistema **AgendeJá – Sistema de Agendamento de Consultas Médicas**.
+Estes são os comportamentos e funcionalidades que o sistema deve possuir:
+
+| Código | Descrição do Requisito Funcional |
+|--------|----------------------------------|
+| RF01   | O sistema deve permitir o **cadastro de pacientes** com dados pessoais e login. |
+| RF02   | O sistema deve permitir o **cadastro de médicos**, suas especialidades e horários disponíveis. |
+| RF03   | O paciente deve ser capaz de **agendar uma consulta médica online**. |
+| RF04   | O sistema deve disponibilizar **uma agenda com horários livres** conforme a especialidade médica. |
+| RF05   | O médico deve poder **visualizar sua agenda de consultas**. |
+| RF06   | O paciente deve poder **cancelar ou reagendar consultas**. |
+| RF07   | O sistema deve enviar **notificações automáticas** aos usuários sobre agendamentos, cancelamentos e lembretes. |
+| RF08   | O sistema deve permitir **login com autenticação** para médicos e pacientes. |
+| RF09   | O administrador deve poder **gerenciar usuários e consultas**. |
+
+
+
+## 3. Requisitos Não Funcionais (RNF)
+
+Estes são critérios de qualidade, restrições técnicas e operacionais do sistema:
+
+| Código | Descrição do Requisito Não Funcional |
+|--------|--------------------------------------|
+| RNF01  | O sistema deve possuir uma **interface intuitiva e responsiva**. |
+| RNF02  | O sistema deve garantir **segurança e proteção de dados pessoais**, conforme a LGPD. |
+| RNF03  | O sistema deve ser acessível via **navegadores web em múltiplos dispositivos** (desktop e mobile). |
+| RNF04  | O tempo de resposta para agendamento deve ser **inferior a 2 segundos**. |
+| RNF05  | A base de dados deve estar disponível **24h por dia, 7 dias por semana**. |
+| RNF06  | As notificações devem ser enviadas **via e-mail e/ou SMS**, conforme configuração do usuário. |
+
 
 ---
 
