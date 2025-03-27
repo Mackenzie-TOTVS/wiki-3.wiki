@@ -40,6 +40,16 @@ Estes são critérios de qualidade, restrições técnicas e operacionais do sis
 | RNF06  | As notificações devem ser enviadas **via e-mail e/ou SMS**, conforme configuração do usuário. |
 
 
+## 4. Regras de Negócio
+
+| Código | Regra de Negócio                                                                 | Mutabilidade | Fonte              |
+|--------|-----------------------------------------------------------------------------------|--------------|--------------------|
+| RN01   | Um paciente só pode agendar no máximo 3 consultas por semana.                    | Média        | Política interna   |
+| RN02   | Um médico não pode ter dois agendamentos no mesmo horário.                       | Baixa        | Regras do sistema  |
+| RN03   | Consultas devem ser marcadas com pelo menos 24 horas de antecedência.            | Alta         | Processo da clínica|
+| RN04   | Se o paciente não confirmar até 1 hora antes, a consulta é automaticamente cancelada. | Alta     | Fluxo operacional  |
+
+
 ---
 ## Coleta colaborativa de requisitos
 
