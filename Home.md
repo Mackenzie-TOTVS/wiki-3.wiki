@@ -133,4 +133,35 @@ O sistema AgendeJá é uma plataforma web de agendamento de consultas médicas, 
 
 ---
 
+## 5. Casos de Uso – Requisitos Funcionais
+
+Nesta seção, os requisitos funcionais do sistema AgendeJá são representados visualmente por meio de **casos de uso**, utilizando o padrão UML. O objetivo é ilustrar de forma clara como cada ator interage com o sistema e quais são suas principais funcionalidades.
+
+### Atores identificados:
+
+- **Paciente**: Usuário final que agenda, cancela e recebe notificações sobre consultas.
+- **Médico**: Profissional que visualiza sua agenda de atendimentos.
+- **Recepcionista**: Pessoa responsável por organizar os horários disponíveis e apoiar o atendimento.
+- **Administrador**: Responsável por cadastrar médicos e configurar regras administrativas do sistema.
+
+### Casos de uso representados:
+
+- Cadastrar-se no sistema
+- Realizar login
+- Agendar consulta
+- Cancelar ou remarcar consulta
+- Receber notificações automáticas
+- Visualizar agenda de consultas
+- Gerenciar consultas e horários
+- Cadastrar médicos e especialidades
+
+### Diagrama de Casos de Uso:
+
+![image](https://github.com/user-attachments/assets/45e251f5-630d-400d-a84f-233603d8d9a6)
+
+
+
+---
+
+Este diagrama auxilia na visualização geral das funcionalidades do sistema e serve como apoio para o desenvolvimento e testes futuros.
 
