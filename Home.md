@@ -40,4 +40,20 @@ Estes são critérios de qualidade, restrições técnicas e operacionais do sis
 | RNF06  | As notificações devem ser enviadas **via e-mail e/ou SMS**, conforme configuração do usuário. |
 
 
+---
+## Coleta colaborativa de requisitos
+
+Cada membro do grupo fez uma rodada individual de levantamento de requisitos. Durante a reunião, as ideias foram discutidas e consolidadas em uma lista única de funcionalidades prioritárias do sistema AgendeJá.
+
+#### Exemplo de requisitos trazidos individualmente:
+- Paciente pode marcar consulta 
+- Médico pode ver sua agenda 
+- Recepcionista pode alterar horários 
+
+#### Resultado da reunião:
+Requisitos consolidados e aprovados pelo grupo:
+1. Paciente pode agendar, remarcar ou cancelar consultas.
+2. Médico pode visualizar e organizar sua agenda.
+3. O sistema envia lembretes automáticos para o paciente.
+4. A recepcionista pode verificar e editar os horários do dia.
 
