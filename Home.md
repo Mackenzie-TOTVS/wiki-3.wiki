@@ -135,33 +135,95 @@ O sistema AgendeJá é uma plataforma web de agendamento de consultas médicas, 
 
 ## 5. Casos de Uso – Requisitos Funcionais
 
-Nesta seção, os requisitos funcionais do sistema AgendeJá são representados visualmente por meio de **casos de uso**, utilizando o padrão UML. O objetivo é ilustrar de forma clara como cada ator interage com o sistema e quais são suas principais funcionalidades.
+Esta seção descreve os **requisitos funcionais** do sistema AgendeJá sob a forma de **casos de uso**, permitindo visualizar de maneira mais clara as interações entre os usuários (atores) e o sistema. Cada requisito funcional já identificado foi convertido em um cenário prático, com início, ações do usuário e respostas do sistema.
 
-### Atores identificados:
 
-- **Paciente**: Usuário final que agenda, cancela e recebe notificações sobre consultas.
-- **Médico**: Profissional que visualiza sua agenda de atendimentos.
-- **Recepcionista**: Pessoa responsável por organizar os horários disponíveis e apoiar o atendimento.
-- **Administrador**: Responsável por cadastrar médicos e configurar regras administrativas do sistema.
+### Caso de Uso 01 – Cadastrar Paciente
 
-### Casos de uso representados:
-
-- Cadastrar-se no sistema
-- Realizar login
-- Agendar consulta
-- Cancelar ou remarcar consulta
-- Receber notificações automáticas
-- Visualizar agenda de consultas
-- Gerenciar consultas e horários
-- Cadastrar médicos e especialidades
-
-### Diagrama de Casos de Uso:
-
-![image](https://github.com/user-attachments/assets/45e251f5-630d-400d-a84f-233603d8d9a6)
+**Ator:** Paciente  
+**Descrição:** O paciente acessa o sistema e realiza seu cadastro informando dados pessoais e criando login e senha.  
+**Fluxo Principal:**
+1. O paciente acessa a tela de cadastro.
+2. Informa nome, e-mail, CPF, data de nascimento e cria uma senha.
+3. O sistema valida os dados e armazena o cadastro.
+4. Mensagem de sucesso é exibida.
 
 
 
----
+### Caso de Uso 02 – Cadastrar Médico
 
-Este diagrama auxilia na visualização geral das funcionalidades do sistema e serve como apoio para o desenvolvimento e testes futuros.
+**Ator:** Administrador  
+**Descrição:** O administrador registra um novo médico, sua especialidade e agenda de horários.  
+**Fluxo Principal:**
+1. O administrador acessa a área de administração.
+2. Clica em "Cadastrar novo médico".
+3. Preenche nome, CRM, especialidade e horários disponíveis.
+4. O sistema salva os dados e exibe mensagem de sucesso.
+
+
+### Caso de Uso 03 – Agendar Consulta
+
+**Ator:** Paciente  
+**Descrição:** O paciente escolhe uma especialidade e horário disponível para agendar uma consulta.  
+**Fluxo Principal:**
+1. O paciente realiza login e acessa a área de agendamento.
+2. Escolhe a especialidade médica desejada.
+3. Visualiza os médicos e horários disponíveis.
+4. Seleciona um horário e confirma o agendamento.
+5. O sistema registra a consulta e envia uma notificação de confirmação.
+
+
+
+### Caso de Uso 04 – Visualizar Agenda
+
+**Ator:** Médico  
+**Descrição:** O médico acessa sua conta para consultar sua agenda de atendimentos.  
+**Fluxo Principal:**
+1. O médico realiza login.
+2. Acessa o menu "Minha agenda".
+3. Visualiza a lista de pacientes e horários marcados.
+
+
+
+### Caso de Uso 05 – Cancelar ou Remarcar Consulta
+
+**Ator:** Paciente  
+**Descrição:** O paciente acessa suas consultas agendadas e opta por cancelar ou reagendar.  
+**Fluxo Principal:**
+1. O paciente acessa a área "Minhas consultas".
+2. Escolhe a consulta que deseja modificar.
+3. Clica em "Cancelar" ou "Reagendar".
+4. O sistema atualiza o status da consulta e envia notificação.
+
+
+### Caso de Uso 06 – Enviar Notificações
+
+**Ator:** Sistema (automático)  
+**Descrição:** O sistema envia mensagens automáticas para lembrar, confirmar ou notificar alterações nas consultas.  
+**Fluxo Principal:**
+1. Uma nova consulta é criada, cancelada ou alterada.
+2. O sistema identifica a ação e agenda o envio de notificação.
+3. O paciente e/ou médico recebem o aviso via e-mail/SMS.
+
+
+
+### Caso de Uso 07 – Login com Autenticação
+
+**Atores:** Paciente, Médico, Administrador  
+**Descrição:** O usuário acessa sua conta no sistema com login e senha.  
+**Fluxo Principal:**
+1. O usuário acessa a tela de login.
+2. Informa CPF e senha.
+3. O sistema valida os dados e permite o acesso ao painel correspondente ao tipo de usuário.
+
+
+
+### Caso de Uso 08 – Gerenciar Usuários e Consultas
+
+**Ator:** Administrador  
+**Descrição:** O administrador pode editar, excluir ou cadastrar novos usuários e visualizar o histórico de consultas.  
+**Fluxo Principal:**
+1. O administrador acessa a área de gerenciamento.
+2. Escolhe entre "Usuários" ou "Consultas".
+3. Executa ações como editar cadastro, remover consulta ou visualizar relatórios.
 
