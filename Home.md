@@ -67,3 +67,118 @@ Requisitos consolidados e aprovados pelo grupo:
 3. O sistema envia lembretes automáticos para o paciente.
 4. A recepcionista pode verificar e editar os horários do dia.
 
+
+---
+
+
+
+# Especificação Suplementar – Sistema AgendeJá
+
+---
+
+## Histórico de Revisões
+
+| Versão | Data       | Descrição                                                      | Autor      |
+|--------|------------|----------------------------------------------------------------|------------|
+| 1.0    | 27/03/2025 | Primeira versão da especificação suplementar do AgendeJá.      | [Seu Nome] |
+
+---
+
+## Introdução
+
+Este documento é o repositório de todos os **requisitos não funcionais** do sistema **AgendeJá** não documentados nos casos de uso.
+
+O sistema AgendeJá é uma plataforma web de agendamento de consultas médicas, voltada para facilitar a marcação, gerenciamento e organização das agendas de pacientes, médicos e recepcionistas.
+
+---
+
+## Segurança
+
+- O sistema exige autenticação para todos os perfis de usuários (paciente, médico, recepcionista, administrador).
+- A senha do usuário deve conter no mínimo 8 caracteres, incluindo letra maiúscula, minúscula e número.
+- Médicos e administradores devem ter autenticação em dois fatores.
+- Os dados dos pacientes devem ser protegidos conforme a LGPD.
+- Após 5 tentativas de login incorretas, o sistema deve bloquear o acesso por 15 minutos.
+
+---
+
+## Usabilidade
+
+### Fatores Humanos
+
+- O sistema terá uma interface **responsiva**, compatível com computadores, tablets e celulares.
+- Todos os botões e textos devem ser legíveis e acessíveis, com contraste adequado de cores.
+- Cores que dificultem a visualização para usuários com daltonismo devem ser evitadas.
+- Os botões de ação (ex: "Agendar", "Cancelar", "Confirmar") devem ser claramente destacados.
+- Alertas importantes (ex: erro no agendamento, confirmação de horário) devem ser emitidos com **feedback visual e sonoro** (vibração ou som no app mobile).
+- A navegação entre as páginas deve ser fluida, com menus simples e autoexplicativos.
+
+---
+
+## Confiabilidade
+
+### Facilidade de Recuperação
+
+- Em caso de falha no servidor de envio de notificações (ex: e-mail/SMS), o sistema deve armazenar o evento em log para reenvio posterior automático.
+- Caso haja perda de conexão durante o agendamento, o sistema deve manter os dados temporários armazenados no navegador por até 10 minutos.
+- Backups da base de dados devem ser realizados diariamente, com retenção de 7 dias.
+
+---
+
+## Desempenho
+
+- O tempo de carregamento da página de agendamento deve ser inferior a **2 segundos** em 90% dos acessos.
+- O sistema deve permitir o acesso simultâneo de até **100 usuários ativos** sem impacto perceptível na performance.
+- A visualização de agenda do médico deve ocorrer em no máximo 1 segundo após o clique.
+
+---
+
+## Disponibilidade
+
+- O sistema deve estar disponível **24 horas por dia, 7 dias por semana**.
+- Janelas de manutenção devem ser previamente agendadas e notificadas aos usuários com no mínimo 24h de antecedência.
+- A taxa de disponibilidade mensal esperada é de **99,5%**.
+
+---
+
+## Restrições Técnicas
+
+- O sistema deve ser compatível com os navegadores: Google Chrome (versão 100+), Firefox (versão 95+), Safari (versão 14+).
+- O banco de dados utilizado será PostgreSQL.
+- A aplicação web será hospedada em ambiente cloud (ex: AWS, Azure ou equivalente).
+
+---
+
+## Componentes Reutilizados
+
+- Será utilizado o serviço de autenticação Firebase Auth para login e verificação de identidade.
+- O envio de notificações será feito via integração com a API Twilio (SMS) e SendGrid (e-mail).
+
+---
+
+## Interfaces
+
+- O sistema se comunicará com APIs externas para envio de e-mail/SMS e validação de CPF.
+- Será disponibilizada uma interface REST para consumo por aplicativos móveis (futura expansão).
+
+---
+
+## Relatórios
+
+- O sistema deve fornecer relatórios mensais para administradores, com estatísticas de:
+  - Consultas realizadas por médico.
+  - Consultas canceladas.
+  - Horários mais agendados.
+  - Volume de notificações enviadas.
+
+---
+
+## Regras de Negócio Específicas
+
+- Um paciente pode agendar no máximo 3 consultas por semana.
+- Consultas devem ser confirmadas com pelo menos 1 hora de antecedência, senão serão canceladas automaticamente.
+- Médicos não podem agendar consultas em horários sobrepostos.
+- O sistema não permite agendamento retroativo (data passada).
+
+---
+
