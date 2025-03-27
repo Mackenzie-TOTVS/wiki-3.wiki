@@ -230,3 +230,88 @@ Esta seção descreve os **requisitos funcionais** do sistema AgendeJá sob a fo
 
 
 ![image](https://github.com/user-attachments/assets/3375d8ac-04c9-469e-9d99-0cd372aafb99)
+
+---
+
+## 6. Requisitos Não Funcionais – Descrição Detalhada
+
+Nesta seção, descrevemos os **Requisitos Não Funcionais (RNFs)** do sistema AgendeJá.  
+Esses requisitos não envolvem ações diretas dos usuários, mas definem **características importantes de qualidade**, como desempenho, segurança, usabilidade, confiabilidade e disponibilidade do sistema.
+
+---
+
+### RNF01 – Interface Intuitiva e Responsiva
+
+**Objetivo:**  
+Garantir uma experiência fácil e agradável para todos os usuários, independentemente do dispositivo utilizado.
+
+**Descrição:**  
+O sistema AgendeJá deve ter uma interface amigável e de fácil navegação. Todos os botões, formulários e telas devem estar bem organizados, com foco na usabilidade. A interface deve se ajustar automaticamente a diferentes tamanhos de tela (computadores, tablets, celulares), mantendo a legibilidade e acessibilidade.
+
+**Impacto no sistema:**  
+Melhora a experiência do usuário, reduz a taxa de erro e aumenta a adesão ao sistema.
+
+---
+
+### RNF02 – Segurança e Proteção de Dados
+
+**Objetivo:**  
+Proteger os dados pessoais dos pacientes, médicos e demais usuários do sistema.
+
+**Descrição:**  
+O sistema deve seguir as diretrizes da LGPD (Lei Geral de Proteção de Dados), garantindo que todas as informações armazenadas — como CPF, histórico de consultas e dados cadastrais — estejam criptografadas e acessíveis apenas a usuários autorizados.
+
+**Impacto no sistema:**  
+Evita vazamentos de dados, garante conformidade legal e aumenta a confiança dos usuários.
+
+---
+
+### RNF03 – Compatibilidade com Dispositivos e Navegadores
+
+**Objetivo:**  
+Permitir que o sistema funcione corretamente em diferentes plataformas e navegadores.
+
+**Descrição:**  
+O AgendeJá deve ser compatível com os principais navegadores modernos (Google Chrome, Firefox, Safari) e dispositivos (smartphones, tablets e desktops). O layout e as funcionalidades devem permanecer operacionais em qualquer cenário de uso.
+
+**Impacto no sistema:**  
+Amplia o acesso ao sistema, reduz limitações técnicas e melhora a inclusão digital.
+
+---
+
+### RNF04 – Tempo de Resposta
+
+**Objetivo:**  
+Oferecer agilidade no uso do sistema e nas principais interações com o usuário.
+
+**Descrição:**  
+A página de agendamento e outras operações críticas devem ser carregadas em no máximo **2 segundos** em 90% dos acessos. Essa resposta rápida melhora a percepção de qualidade e evita frustrações no uso.
+
+**Impacto no sistema:**  
+Melhora o desempenho percebido e evita abandono do sistema por lentidão.
+
+---
+
+### RNF05 – Alta Disponibilidade
+
+**Objetivo:**  
+Manter o sistema acessível a qualquer momento, inclusive fora do horário comercial.
+
+**Descrição:**  
+O sistema deve estar no ar 24 horas por dia, 7 dias por semana, sem interrupções inesperadas. Em caso de manutenção programada, os usuários devem ser notificados com antecedência mínima de 24 horas.
+
+**Impacto no sistema:**  
+Garante continuidade do serviço, permite agendamento em horários flexíveis e reduz falhas operacionais.
+
+---
+
+### RNF06 – Envio de Notificações
+
+**Objetivo:**  
+Manter pacientes e médicos informados sobre suas consultas.
+
+**Descrição:**  
+O sistema deve enviar automaticamente notificações por e-mail e/ou SMS para lembrar, confirmar ou alertar sobre agendamentos, cancelamentos e alterações. O canal de envio será definido pelo usuário no momento do cadastro.
+
+**Impacto no sistema:**  
+Reduz faltas em consultas, melhora a comunicação e evita conflitos de agenda.
