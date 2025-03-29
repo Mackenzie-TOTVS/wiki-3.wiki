@@ -238,7 +238,7 @@ Esta seção descreve os **requisitos funcionais** do sistema AgendeJá sob a fo
 Nesta seção, descrevemos os **Requisitos Não Funcionais (RNFs)** do sistema AgendeJá.  
 Esses requisitos não envolvem ações diretas dos usuários, mas definem **características importantes de qualidade**, como desempenho, segurança, usabilidade, confiabilidade e disponibilidade do sistema.
 
----
+
 
 ### RNF01 – Interface Intuitiva e Responsiva
 
@@ -251,7 +251,7 @@ O sistema AgendeJá deve ter uma interface amigável e de fácil navegação. To
 **Impacto no sistema:**  
 Melhora a experiência do usuário, reduz a taxa de erro e aumenta a adesão ao sistema.
 
----
+
 
 ### RNF02 – Segurança e Proteção de Dados
 
@@ -264,7 +264,7 @@ O sistema deve seguir as diretrizes da LGPD (Lei Geral de Proteção de Dados), 
 **Impacto no sistema:**  
 Evita vazamentos de dados, garante conformidade legal e aumenta a confiança dos usuários.
 
----
+
 
 ### RNF03 – Compatibilidade com Dispositivos e Navegadores
 
@@ -277,7 +277,6 @@ O AgendeJá deve ser compatível com os principais navegadores modernos (Google 
 **Impacto no sistema:**  
 Amplia o acesso ao sistema, reduz limitações técnicas e melhora a inclusão digital.
 
----
 
 ### RNF04 – Tempo de Resposta
 
@@ -290,7 +289,7 @@ A página de agendamento e outras operações críticas devem ser carregadas em 
 **Impacto no sistema:**  
 Melhora o desempenho percebido e evita abandono do sistema por lentidão.
 
----
+
 
 ### RNF05 – Alta Disponibilidade
 
@@ -303,7 +302,7 @@ O sistema deve estar no ar 24 horas por dia, 7 dias por semana, sem interrupçõ
 **Impacto no sistema:**  
 Garante continuidade do serviço, permite agendamento em horários flexíveis e reduz falhas operacionais.
 
----
+
 
 ### RNF06 – Envio de Notificações
 
@@ -315,3 +314,71 @@ O sistema deve enviar automaticamente notificações por e-mail e/ou SMS para le
 
 **Impacto no sistema:**  
 Reduz faltas em consultas, melhora a comunicação e evita conflitos de agenda.
+
+
+
+## 7. Regras de Negócio – Descrição Detalhada
+
+Nesta seção são descritas as **Regras de Negócio** que o sistema AgendeJá deve seguir. Essas regras representam as políticas e restrições específicas da clínica que precisam ser respeitadas durante a operação do sistema.
+
+Diferente dos requisitos funcionais, que indicam o que o sistema deve fazer, as regras de negócio representam **limites, critérios ou condições obrigatórias** que devem ser aplicadas a essas funcionalidades.
+
+
+### RN01 – Limite de agendamentos por paciente
+
+**Regra:**  
+Um paciente só pode agendar no máximo 3 consultas por semana.
+
+**Justificativa:**  
+Essa regra visa equilibrar a distribuição de horários disponíveis e evitar acúmulo de agendamentos por um único paciente.
+
+**Impacto no sistema:**  
+O sistema deve realizar a contagem automática de consultas por paciente a cada semana e bloquear novos agendamentos caso o limite seja atingido.
+
+
+
+### RN02 – Prevenção de conflitos de agenda para médicos
+
+**Regra:**  
+Um médico não pode ter dois agendamentos no mesmo horário.
+
+**Justificativa:**  
+Garante que não haja sobreposição de atendimentos e que o cronograma do médico seja respeitado de forma precisa.
+
+**Impacto no sistema:**  
+Antes de confirmar um novo agendamento, o sistema deve verificar se o horário escolhido já está reservado para outro paciente.
+
+
+
+### RN03 – Antecedência mínima para agendamento
+
+**Regra:**  
+Consultas devem ser marcadas com pelo menos 24 horas de antecedência.
+
+**Justificativa:**  
+Garante tempo adequado para organização do atendimento e comunicação com o médico.
+
+**Impacto no sistema:**  
+O sistema deve impedir o agendamento de consultas com menos de 24 horas de intervalo entre a data atual e o horário solicitado.
+
+
+
+### RN04 – Cancelamento automático por falta de confirmação
+
+**Regra:**  
+Se o paciente não confirmar até 1 hora antes, a consulta é automaticamente cancelada.
+
+**Justificativa:**  
+Evita ocupação de horários com pacientes que não comparecerão, abrindo a agenda para outras marcações.
+
+**Impacto no sistema:**  
+O sistema deve verificar o status de confirmação de cada consulta e executar o cancelamento automático quando a regra for violada, além de notificar os envolvidos.
+
+
+
+## Considerações finais
+
+As regras descritas acima são essenciais para garantir o bom funcionamento do sistema AgendeJá dentro da realidade operacional da clínica.  
+Elas devem ser implementadas de forma **automática e validada pelo sistema**, garantindo que nenhum usuário burle os critérios definidos.
+
+Essas regras também se relacionam diretamente com os requisitos funcionais já definidos, garantindo **coerência entre o comportamento do sistema e as políticas da instituição.**
